@@ -56,7 +56,6 @@ export async function renderPageToCanvas(
   const renderTask = page.render({
     canvasContext: context,
     viewport,
-    canvas,
   });
   await renderTask.promise;
 
