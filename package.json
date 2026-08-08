@@ -1,0 +1,42 @@
+{
+  "name": "mj-pdf-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MJ PDF Studio - Premium PDF editing and document tools suite",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^16.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.6.0",
+    "pdfjs-dist": "^4.7.76",
+    "pdf-lib": "^1.17.1",
+    "react-icons": "^5.3.0",
+    "react-draggable": "^4.4.6",
+    "react-dropzone": "^14.2.9",
+    "framer-motion": "^11.11.17",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^2.5.4",
+    "uuid": "^11.0.3",
+    "jszip": "^3.10.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/uuid": "^10.0.0",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.15",
+    "eslint": "^9.15.0",
+    "eslint-config-next": "^16.0.0"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}
